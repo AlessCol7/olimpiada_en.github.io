@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Olimpiada de Limba Engleză — Etapa Locală (07.02.2026)</title>
+  <title>Olimpiada de Limba Engleză — Etapa Locală, 7 februarie 2026 — Varianta 1</title>
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
-  <!-- Google Fonts: Inter & Merriweather for Reading Passage -->
+  <!-- Google Fonts: Inter & Merriweather -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
@@ -23,7 +23,6 @@
     };
   </script>
   <style>
-    /* Smooth custom transitions and print optimizations */
     @media print {
       .no-print {
         display: none !important;
@@ -40,7 +39,7 @@
     }
     .reading-passage {
       font-family: 'Merriweather', serif;
-      line-height: 1.85;
+      line-height: 1.95;
     }
   </style>
 </head>
@@ -49,35 +48,33 @@
   <!-- Sticky Top Utility Bar -->
   <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm no-print">
     <div class="max-w-5xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
-      <!-- Brand / Exam Badge -->
+      <!-- Exam Identity -->
       <div class="flex items-center gap-2.5">
-        <div class="w-9 h-9 rounded-xl bg-indigo-900 text-white flex items-center justify-center font-bold text-sm shadow-sm">
-          EN
+        <div class="w-9 h-9 rounded-xl bg-indigo-950 text-white flex items-center justify-center font-bold text-sm shadow-sm">
+          VI
         </div>
         <div>
-          <span class="text-xs font-bold uppercase tracking-wider text-indigo-700 block">Etapa Locală • 07.02.2026</span>
-          <span class="text-sm font-semibold text-slate-900">Clasa a V-a — Varianta 1</span>
+          <span class="text-xs font-bold uppercase tracking-wider text-indigo-700 block">Etapa Locală • 7 februarie 2026</span>
+          <span class="text-sm font-semibold text-slate-900">Clasa a VI-a — Varianta 1</span>
         </div>
       </div>
 
-      <!-- Controls: Timer, Teacher Mode & Print -->
+      <!-- Controls: 90-Min Timer & Print -->
       <div class="flex flex-wrap items-center gap-2 sm:gap-3">
-        <!-- Countdown Timer Widget -->
         <div class="flex items-center gap-1.5 bg-slate-100 border border-slate-200 rounded-xl px-3 py-1.5">
           <svg class="w-4 h-4 text-slate-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
           </svg>
           <span id="timer-display" class="font-mono text-sm font-bold text-slate-800 w-14 text-center">90:00</span>
-          <button id="timer-toggle-btn" onclick="toggleTimer()" class="text-xs font-semibold px-2 py-1 rounded-lg bg-indigo-600 text-white hover:bg-indigo-700 transition">
+          <button id="timer-toggle-btn" onclick="toggleTimer()" class="text-xs font-semibold px-2.5 py-1 rounded-lg bg-indigo-600 text-white hover:bg-indigo-700 transition">
             Start
           </button>
-          <button onclick="resetTimer()" title="Reset timer to 90:00" class="text-xs font-medium px-1.5 py-1 rounded-lg text-slate-600 hover:bg-slate-200 transition">
+          <button onclick="resetTimer()" title="Reset timer to 90:00" class="text-xs font-medium px-2 py-1 rounded-lg text-slate-600 hover:bg-slate-200 transition">
             ↺
           </button>
         </div>
 
-        <!-- Print Button -->
-        <button onclick="window.print()" class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border border-slate-300 bg-white text-slate-700 hover:bg-slate-50 text-xs font-semibold transition">
+        <button onclick="window.print()" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl border border-slate-300 bg-white text-slate-700 hover:bg-slate-50 text-xs font-semibold transition">
           <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z" />
           </svg>
@@ -87,240 +84,356 @@
     </div>
   </header>
 
-  <!-- Main Exam Container -->
+  <!-- Main Exam Content -->
   <main class="max-w-4xl mx-auto px-4 sm:px-6 py-8 sm:py-10 space-y-8">
 
     <!-- Exam Paper Header & Official Instructions -->
     <section class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden exam-card">
       <div class="bg-gradient-to-r from-indigo-950 via-indigo-900 to-slate-900 px-6 sm:px-8 py-7 text-white">
         <div class="flex flex-wrap items-center justify-between gap-2 text-indigo-200 text-xs font-semibold uppercase tracking-widest mb-2">
-          <span>Ministerul Educației • România</span>
-          <span>07.02.2026</span>
+          <span>Olimpiada de Limba Engleză • Clasa a VI-a</span>
+          <span>7 februarie 2026</span>
         </div>
         <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight">
-          Olimpiada de Limba Engleză — Etapa Locală
+          Varianta 1 — ETAPA LOCALĂ
         </h1>
-        <p class="mt-1 text-indigo-100 text-base sm:text-lg font-medium">
-          Clasa a V-a • Varianta 1
+        <p class="mt-1 text-indigo-100 text-sm sm:text-base font-medium">
+          Subiectul I (30p) • Subiectul II (30p) • Subiectul III (30p) • Din oficiu (10p)
         </p>
       </div>
 
       <!-- Rules Banner -->
       <div class="p-6 sm:px-8 bg-slate-50/70 border-t border-slate-100">
-        <h2 class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-3">Instrucțiuni și Regulament</h2>
-        <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-sm text-slate-700">
-          <li class="flex items-start gap-2.5 bg-white p-3 rounded-xl border border-slate-200/80">
+        <h2 class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-3">Instrucțiuni</h2>
+        <ul class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-sm text-slate-700">
+          <li class="flex items-start gap-2.5 bg-white p-3.5 rounded-xl border border-slate-200/80">
             <span class="text-indigo-600 font-bold">•</span>
             <span><strong>Toate subiectele sunt obligatorii.</strong></span>
           </li>
-          <li class="flex items-start gap-2.5 bg-white p-3 rounded-xl border border-slate-200/80">
+          <li class="flex items-start gap-2.5 bg-white p-3.5 rounded-xl border border-slate-200/80">
             <span class="text-emerald-600 font-bold">•</span>
             <span><strong>Se acordă 10 puncte din oficiu.</strong></span>
           </li>
-          <li class="flex items-start gap-2.5 bg-white p-3 rounded-xl border border-slate-200/80">
-            <span class="text-indigo-600 font-bold">•</span>
-            <span>Pentru rezolvarea completă a examenului se acordă <strong>100 de puncte</strong>.</span>
-          </li>
-          <li class="flex items-start gap-2.5 bg-white p-3 rounded-xl border border-slate-200/80">
+          <li class="flex items-start gap-2.5 bg-white p-3.5 rounded-xl border border-slate-200/80">
             <span class="text-amber-600 font-bold">•</span>
-            <span>Timpul de elaborare a răspunsurilor este de <strong>90 de minute</strong>.</span>
+            <span>Timpul efectiv de lucru este de <strong>90 de minute</strong>.</span>
           </li>
         </ul>
       </div>
     </section>
 
-    <!-- Score Summary Banner (Shown after submission) -->
-    <div id="score-banner" class="hidden rounded-2xl border-2 border-emerald-500 bg-emerald-50/90 p-6 shadow-md transition-all">
+    <!-- Score Summary Banner (Revealed ONLY after clicking Submit & Check Answers) -->
+    <div id="score-banner" class="hidden rounded-2xl border-2 border-emerald-500 bg-emerald-50/95 p-6 shadow-md transition-all">
       <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
           <span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-bold uppercase tracking-wider bg-emerald-600 text-white mb-1">
-            Evaluation Complete
+            Results & Answer Key Unlocked
           </span>
           <h2 class="text-2xl font-extrabold text-slate-900">
-            Your Score: <span id="total-score-text" class="text-emerald-700">0</span> / <span id="max-score-text">70</span> points
+            Auto-Graded Score: <span id="auto-score-text" class="text-emerald-700">0</span> / 70 points
+            <span class="text-sm font-semibold text-slate-600">(+ up to 30p teacher review for Writing = 100p)</span>
           </h2>
-          <p id="score-breakdown-text" class="text-sm text-slate-700 mt-1">
-            Includes 10 points <em>din oficiu</em> + points earned across Exercises I–V.
-          </p>
+          <p id="score-breakdown-text" class="text-sm text-slate-700 mt-1"></p>
         </div>
         <button onclick="resetExam()" class="self-start sm:self-center px-5 py-2.5 rounded-xl bg-white border border-slate-300 hover:bg-slate-100 text-slate-800 font-semibold text-sm shadow-sm transition">
-          Reset Test & Try Again
+          Reset Exam
         </button>
       </div>
     </div>
 
     <!-- ===================================================================== -->
-    <!-- PART I — USE OF ENGLISH (30 points)                                   -->
+    <!-- SUBIECTUL I — USE OF ENGLISH (30 puncte)                              -->
     <!-- ===================================================================== -->
     <div class="flex items-center justify-between border-b-2 border-indigo-900 pb-2 pt-2">
       <div>
-        <span class="text-xs font-bold uppercase tracking-widest text-indigo-700">Part I</span>
-        <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900">USE OF ENGLISH</h2>
+        <span class="text-xs font-bold uppercase tracking-widest text-indigo-700">Subiectul I</span>
+        <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900">Use of English</h2>
       </div>
       <span class="px-3.5 py-1 rounded-full bg-indigo-100 text-indigo-900 font-bold text-sm">
-        30 points
+        30 puncte
       </span>
     </div>
 
-    <!-- EXERCISE I: Open Cloze (5 x 1p = 5p) -->
+    <!-- I.1. Word Formation (5 x 1p = 5p) -->
+    <section class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-sm exam-card">
+      <div class="flex flex-wrap items-baseline justify-between gap-2 mb-5">
+        <h3 class="text-lg font-bold text-slate-900">
+          I.1. Use the word in brackets to form a new word that fits into each blank.
+        </h3>
+        <span class="text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-lg bg-slate-100 text-slate-600">
+          5 × 1p = 5p
+        </span>
+      </div>
+
+      <div id="ex1-container" class="space-y-4"></div>
+    </section>
+
+    <!-- I.2. Multiple Choice Verb & Grammar Forms (10 x 1p = 10p) -->
+    <section class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-sm exam-card">
+      <div class="flex flex-wrap items-baseline justify-between gap-2 mb-5">
+        <h3 class="text-lg font-bold text-slate-900">
+          I.2. Choose the correct form of the verb:
+        </h3>
+        <span class="text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-lg bg-slate-100 text-slate-600">
+          10 × 1p = 10p
+        </span>
+      </div>
+
+      <div id="ex2-container" class="space-y-4"></div>
+    </section>
+
+    <!-- I.3. Gap Fill from Word Bank (5 x 1p = 5p) -->
     <section class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-sm exam-card">
       <div class="flex flex-wrap items-baseline justify-between gap-2 mb-4">
         <h3 class="text-lg font-bold text-slate-900">
-          I. Read the text. Fill in each gap with ONE suitable word.
+          I.3. Complete the gaps with ONE word from the list which fits best. There are THREE extra words you don’t need.
         </h3>
         <span class="text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-lg bg-slate-100 text-slate-600">
-          5 items × 1 point = 5p
+          5 × 1p = 5p
         </span>
       </div>
 
-      <div class="bg-slate-50 border border-slate-200/90 rounded-xl p-5 sm:p-6 text-base sm:text-lg leading-loose text-slate-800">
-        My best friend is Anna. She is eleven years old and lives
-        <span class="inline-flex items-center align-baseline mx-1">
-          <span class="text-xs font-bold text-indigo-700 mr-1">(1)</span>
-          <input type="text" id="ex1-1" autocomplete="off" spellcheck="false" placeholder="..."
-            class="w-28 sm:w-32 px-2.5 py-0.5 text-center font-semibold text-indigo-950 bg-white border-b-2 border-indigo-400 rounded-t-md focus:outline-none focus:border-indigo-700 focus:bg-indigo-50/40 transition" />
-        </span>
-        a small town. We go to school together every day. After classes, we often play
-        <span class="inline-flex items-center align-baseline mx-1">
-          <span class="text-xs font-bold text-indigo-700 mr-1">(2)</span>
-          <input type="text" id="ex1-2" autocomplete="off" spellcheck="false" placeholder="..."
-            class="w-28 sm:w-32 px-2.5 py-0.5 text-center font-semibold text-indigo-950 bg-white border-b-2 border-indigo-400 rounded-t-md focus:outline-none focus:border-indigo-700 focus:bg-indigo-50/40 transition" />
-        </span>
-        the park. Anna likes reading books,
-        <span class="inline-flex items-center align-baseline mx-1">
-          <span class="text-xs font-bold text-indigo-700 mr-1">(3)</span>
-          <input type="text" id="ex1-3" autocomplete="off" spellcheck="false" placeholder="..."
-            class="w-28 sm:w-32 px-2.5 py-0.5 text-center font-semibold text-indigo-950 bg-white border-b-2 border-indigo-400 rounded-t-md focus:outline-none focus:border-indigo-700 focus:bg-indigo-50/40 transition" />
-        </span>
-        I prefer playing football. At the weekend, we sometimes visit her grandparents, who live
-        <span class="inline-flex items-center align-baseline mx-1">
-          <span class="text-xs font-bold text-indigo-700 mr-1">(4)</span>
-          <input type="text" id="ex1-4" autocomplete="off" spellcheck="false" placeholder="..."
-            class="w-28 sm:w-32 px-2.5 py-0.5 text-center font-semibold text-indigo-950 bg-white border-b-2 border-indigo-400 rounded-t-md focus:outline-none focus:border-indigo-700 focus:bg-indigo-50/40 transition" />
-        </span>
-        a farm. They have a dog and two cats,
-        <span class="inline-flex items-center align-baseline mx-1">
-          <span class="text-xs font-bold text-indigo-700 mr-1">(5)</span>
-          <input type="text" id="ex1-5" autocomplete="off" spellcheck="false" placeholder="..."
-            class="w-28 sm:w-32 px-2.5 py-0.5 text-center font-semibold text-indigo-950 bg-white border-b-2 border-indigo-400 rounded-t-md focus:outline-none focus:border-indigo-700 focus:bg-indigo-50/40 transition" />
-        </span>
-        are very friendly.
-      </div>
-
-      <!-- Feedback / Answer Key Container for Ex I -->
-      <div id="ex1-feedback" class="hidden mt-4 p-4 rounded-xl bg-slate-50 border border-slate-200 text-sm space-y-1.5"></div>
-    </section>
-
-    <!-- EXERCISE II: Multiple Choice (10 x 1p = 10p) -->
-    <section class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-sm exam-card">
-      <div class="flex flex-wrap items-baseline justify-between gap-2 mb-5">
-        <h3 class="text-lg font-bold text-slate-900">
-          II. Choose the correct answer (A, B, or C).
-        </h3>
-        <span class="text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-lg bg-slate-100 text-slate-600">
-          10 items × 1 point = 10p
-        </span>
-      </div>
-
-      <div id="ex2-container" class="space-y-4">
-        <!-- Populated dynamically via JS for clean state & grading -->
-      </div>
-    </section>
-
-    <!-- EXERCISE III: Translation Romanian -> English (5 x 2p = 10p) -->
-    <section class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-sm exam-card">
-      <div class="flex flex-wrap items-baseline justify-between gap-2 mb-2">
-        <h3 class="text-lg font-bold text-slate-900">
-          III. Translate the following sentences into English:
-        </h3>
-        <span class="text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-lg bg-slate-100 text-slate-600">
-          5 sentences × 2 points = 10p
-        </span>
-      </div>
-      <p class="text-xs text-slate-500 mb-5">
-        Write full English sentences with proper punctuation and capitalization. Accepted variations are automatically checked.
-      </p>
-
-      <div id="ex3-container" class="space-y-5">
-        <!-- Populated dynamically via JS -->
-      </div>
-    </section>
-
-    <!-- EXERCISE IV: Word Formation (5 x 1p = 5p) -->
-    <section class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-sm exam-card">
-      <div class="flex flex-wrap items-baseline justify-between gap-2 mb-5">
-        <h3 class="text-lg font-bold text-slate-900">
-          IV. Fill in the blanks with the correct form of the words in brackets:
-        </h3>
-        <span class="text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-lg bg-slate-100 text-slate-600">
-          5 items × 1 point = 5p
-        </span>
-      </div>
-
-      <div id="ex4-container" class="space-y-4">
-        <!-- Populated dynamically via JS -->
-      </div>
-    </section>
-
-    <!-- ===================================================================== -->
-    <!-- READING COMPREHENSION (30 points)                                     -->
-    <!-- ===================================================================== -->
-    <div class="flex items-center justify-between border-b-2 border-indigo-900 pb-2 pt-4">
-      <div>
-        <span class="text-xs font-bold uppercase tracking-widest text-indigo-700">Part I (continued)</span>
-        <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900">READING COMPREHENSION</h2>
-      </div>
-      <span class="px-3.5 py-1 rounded-full bg-indigo-100 text-indigo-900 font-bold text-sm">
-        30 points
-      </span>
-    </div>
-
-    <!-- EXERCISE V: Reading Comprehension -->
-    <section class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-sm exam-card space-y-6">
-      <div class="flex flex-wrap items-baseline justify-between gap-2">
-        <h3 class="text-lg font-bold text-slate-900">
-          V. Read the text carefully. For questions 1–4, choose the best answer (A, B, or C).
-        </h3>
-        <span class="text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-lg bg-slate-100 text-slate-600">
-          4 transcribed items × 7.5 points = 30p
-        </span>
-      </div>
-
-      <!-- Helpful Note about the scanned document -->
-      <div class="flex items-start gap-3 p-3.5 rounded-xl bg-sky-50 border border-sky-200 text-xs sm:text-sm text-sky-900">
-        <svg class="w-5 h-5 text-sky-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
-        </svg>
-        <div>
-          <strong>Note on Exam Paper Transcription:</strong> The original rubric states <em>"6 items × 5 points (30 points)"</em>, while the provided test pages show Questions 1–4 (with Question 4's multiple-choice options reconstructed directly from the text, and Questions 5–6 plus Part II Writing omitted on the remaining page). Each of the 4 questions below is weighted at <strong>7.5 points</strong> so the Reading Comprehension section equals the full <strong>30 points</strong>.
+      <!-- Word Bank Box -->
+      <div class="mb-6 p-4 rounded-xl bg-indigo-50/70 border border-indigo-200 text-center">
+        <span class="block text-[11px] font-bold uppercase tracking-widest text-indigo-700 mb-2">Word Bank (3 extra words)</span>
+        <div class="flex flex-wrap items-center justify-center gap-2 sm:gap-3">
+          <span class="px-3.5 py-1.5 rounded-lg bg-white border border-indigo-200 font-semibold text-slate-800 text-sm shadow-xs">which</span>
+          <span class="px-3.5 py-1.5 rounded-lg bg-white border border-indigo-200 font-semibold text-slate-800 text-sm shadow-xs">there</span>
+          <span class="px-3.5 py-1.5 rounded-lg bg-white border border-indigo-200 font-semibold text-slate-800 text-sm shadow-xs">geese</span>
+          <span class="px-3.5 py-1.5 rounded-lg bg-white border border-indigo-200 font-semibold text-slate-800 text-sm shadow-xs">never</span>
+          <span class="px-3.5 py-1.5 rounded-lg bg-white border border-indigo-200 font-semibold text-slate-800 text-sm shadow-xs">on</span>
+          <span class="px-3.5 py-1.5 rounded-lg bg-white border border-indigo-200 font-semibold text-slate-800 text-sm shadow-xs">up</span>
+          <span class="px-3.5 py-1.5 rounded-lg bg-white border border-indigo-200 font-semibold text-slate-800 text-sm shadow-xs">its</span>
+          <span class="px-3.5 py-1.5 rounded-lg bg-white border border-indigo-200 font-semibold text-slate-800 text-sm shadow-xs">where</span>
         </div>
       </div>
 
-      <!-- Reading Passage Card -->
+      <div id="ex3-container" class="space-y-4"></div>
+    </section>
+
+    <!-- I.4. Translation Romanian -> English (5 x 2p = 10p) -->
+    <section class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-sm exam-card">
+      <div class="flex flex-wrap items-baseline justify-between gap-2 mb-2">
+        <h3 class="text-lg font-bold text-slate-900">
+          I.4. Translate the sentences into English.
+        </h3>
+        <span class="text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-lg bg-slate-100 text-slate-600">
+          5 × 2p = 10p
+        </span>
+      </div>
+      <p class="text-xs text-slate-500 mb-5">
+        Write complete English sentences. Common valid grammatical variations are automatically accepted.
+      </p>
+
+      <div id="ex4-container" class="space-y-5"></div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SUBIECTUL II — READING COMPREHENSION (30 puncte)                      -->
+    <!-- ===================================================================== -->
+    <div class="flex items-center justify-between border-b-2 border-indigo-900 pb-2 pt-4">
+      <div>
+        <span class="text-xs font-bold uppercase tracking-widest text-indigo-700">Subiectul II</span>
+        <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900">Reading comprehension</h2>
+      </div>
+      <span class="px-3.5 py-1 rounded-full bg-indigo-100 text-indigo-900 font-bold text-sm">
+        30 puncte
+      </span>
+    </div>
+
+    <section class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-sm exam-card space-y-6">
+      <div class="flex flex-wrap items-baseline justify-between gap-2">
+        <h3 class="text-lg font-bold text-slate-900">
+          Read the text. Five sentences have been removed from the text below. For each question (1–5), choose the correct answer (A–H). There are THREE extra sentences which you do not need to use.
+        </h3>
+        <span class="text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-lg bg-slate-100 text-slate-600">
+          5 × 6p = 30p
+        </span>
+      </div>
+
+      <!-- Gapped Text Passage -->
       <article class="bg-amber-50/40 border border-amber-200/80 rounded-2xl p-6 sm:p-8 shadow-inner">
-        <h4 class="text-center font-serif font-bold text-xl text-slate-900 mb-4">
-          A Busy Weekend in London
+        <h4 class="text-center font-serif font-bold text-xl text-slate-900 mb-5">
+          A April Fools’ Day
         </h4>
         <div class="reading-passage text-slate-800 text-sm sm:text-base space-y-4">
           <p>
-            Hi! I’m Mark. I live in a small apartment in London with my older brother, Leo. On Saturdays, our routine changes. We don’t wake up early; instead, we stay in bed until nine o’clock. After a slow breakfast, Leo usually goes to the gym, while I prefer to read a book or practice the guitar in my room.
+            April Fools’ Day, also known as All Fools’ Day is not a national holiday in England. The idea is to trick other people, to try to make them believe things that are not true.
+            <span class="inline-flex items-center align-baseline mx-1 my-0.5">
+              <span class="font-sans text-xs font-extrabold text-indigo-700 mr-1">1)</span>
+              <select id="reading-gap-1" aria-label="Gap 1" class="font-sans text-sm font-bold text-indigo-950 bg-white border-2 border-indigo-300 rounded-lg px-2.5 py-1 focus:outline-none focus:border-indigo-700 transition">
+                <option value="">Select A–H</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+                <option value="E">E</option>
+                <option value="F">F</option>
+                <option value="G">G</option>
+                <option value="H">H</option>
+              </select>
+            </span>
+            Although most of the tricks have been used for a long time, they often succeed.
           </p>
+
           <p>
-            In the afternoon, we often meet our friends in the city center. We usually visit a museum or watch a movie at the cinema. Leo loves action films, but I think they are a bit boring. I prefer comedies because they make me laugh. In the evening, we rarely cook at home; we usually try a new Italian or Indian restaurant. We always walk back home because the night air is very refreshing. It’s a tiring but wonderful day!
+            The simplest pranks usually involve children who, for example, tell each other that their shoelaces are undone.
+            <span class="inline-flex items-center align-baseline mx-1 my-0.5">
+              <span class="font-sans text-xs font-extrabold text-indigo-700 mr-1">2)</span>
+              <select id="reading-gap-2" aria-label="Gap 2" class="font-sans text-sm font-bold text-indigo-950 bg-white border-2 border-indigo-300 rounded-lg px-2.5 py-1 focus:outline-none focus:border-indigo-700 transition">
+                <option value="">Select A–H</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+                <option value="E">E</option>
+                <option value="F">F</option>
+                <option value="G">G</option>
+                <option value="H">H</option>
+              </select>
+            </span>
+            Sometimes people are told that their jackets have been torn or they are sent on a false business errand.
+            <span class="inline-flex items-center align-baseline mx-1 my-0.5">
+              <span class="font-sans text-xs font-extrabold text-indigo-700 mr-1">3)</span>
+              <select id="reading-gap-3" aria-label="Gap 3" class="font-sans text-sm font-bold text-indigo-950 bg-white border-2 border-indigo-300 rounded-lg px-2.5 py-1 focus:outline-none focus:border-indigo-700 transition">
+                <option value="">Select A–H</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+                <option value="E">E</option>
+                <option value="F">F</option>
+                <option value="G">G</option>
+                <option value="H">H</option>
+              </select>
+            </span>
+            They produce sensational news on television, radio, and in the press.
+            <span class="inline-flex items-center align-baseline mx-1 my-0.5">
+              <span class="font-sans text-xs font-extrabold text-indigo-700 mr-1">4)</span>
+              <select id="reading-gap-4" aria-label="Gap 4" class="font-sans text-sm font-bold text-indigo-950 bg-white border-2 border-indigo-300 rounded-lg px-2.5 py-1 focus:outline-none focus:border-indigo-700 transition">
+                <option value="">Select A–H</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+                <option value="E">E</option>
+                <option value="F">F</option>
+                <option value="G">G</option>
+                <option value="H">H</option>
+              </select>
+            </span>
+            Those who continue to play jokes in the afternoon are April fools themselves.
+          </p>
+
+          <p>
+            Several theories have been put forward about how the tradition began.
+            <span class="inline-flex items-center align-baseline mx-1 my-0.5">
+              <span class="font-sans text-xs font-extrabold text-indigo-700 mr-1">5)</span>
+              <select id="reading-gap-5" aria-label="Gap 5" class="font-sans text-sm font-bold text-indigo-950 bg-white border-2 border-indigo-300 rounded-lg px-2.5 py-1 focus:outline-none focus:border-indigo-700 transition">
+                <option value="">Select A–H</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+                <option value="E">E</option>
+                <option value="F">F</option>
+                <option value="G">G</option>
+                <option value="H">H</option>
+              </select>
+            </span>
+            So the origin of the “custom of making April Fools” remains uncertain and unknown.
           </p>
         </div>
       </article>
 
-      <!-- Reading Questions 1-4 -->
-      <div id="ex5-container" class="space-y-5 pt-2">
-        <!-- Populated dynamically via JS -->
+      <!-- Reference Sentences A-H -->
+      <div class="bg-slate-50 border border-slate-200 rounded-2xl p-5 sm:p-6">
+        <h4 class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-3">Removed Sentences (A–H)</h4>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-2.5 text-sm">
+          <div class="p-2.5 rounded-xl bg-white border border-slate-200/80"><strong class="text-indigo-700 mr-1.5">A)</strong> Children stick paper fish to their friends’ backs.</div>
+          <div class="p-2.5 rounded-xl bg-white border border-slate-200/80"><strong class="text-indigo-700 mr-1.5">B)</strong> The media also join in.</div>
+          <div class="p-2.5 rounded-xl bg-white border border-slate-200/80"><strong class="text-indigo-700 mr-1.5">C)</strong> April Fools’ Day is not a national holiday.</div>
+          <div class="p-2.5 rounded-xl bg-white border border-slate-200/80"><strong class="text-indigo-700 mr-1.5">D)</strong> Both children and adults play all kinds of practical jokes then.</div>
+          <div class="p-2.5 rounded-xl bg-white border border-slate-200/80"><strong class="text-indigo-700 mr-1.5">E)</strong> Why do we do this, and where did it start?</div>
+          <div class="p-2.5 rounded-xl bg-white border border-slate-200/80"><strong class="text-indigo-700 mr-1.5">F)</strong> Unfortunately, none of them are interesting.</div>
+          <div class="p-2.5 rounded-xl bg-white border border-slate-200/80"><strong class="text-indigo-700 mr-1.5">G)</strong> Then they cry out “April Fool!” when the victims glance at their feet.</div>
+          <div class="p-2.5 rounded-xl bg-white border border-slate-200/80"><strong class="text-indigo-700 mr-1.5">H)</strong> In the UK, the jokes and pranks should stop by noon.</div>
+        </div>
       </div>
+
+      <!-- Reading Feedback Container (Hidden until submit) -->
+      <div id="reading-feedback" class="hidden space-y-2.5 pt-2"></div>
     </section>
 
-    <!-- Bottom Action Bar -->
+    <!-- ===================================================================== -->
+    <!-- SUBIECTUL III — WRITING (30 puncte)                                   -->
+    <!-- ===================================================================== -->
+    <div class="flex items-center justify-between border-b-2 border-indigo-900 pb-2 pt-4">
+      <div>
+        <span class="text-xs font-bold uppercase tracking-widest text-indigo-700">Subiectul III</span>
+        <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900">Writing</h2>
+      </div>
+      <span class="px-3.5 py-1 rounded-full bg-indigo-100 text-indigo-900 font-bold text-sm">
+        30 puncte
+      </span>
+    </div>
+
+    <section class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-sm exam-card space-y-5">
+      <div class="bg-indigo-50/70 border border-indigo-200 rounded-xl p-4 sm:p-5 text-sm sm:text-base text-slate-800 leading-relaxed">
+        <strong>Prompt:</strong> Write a short essay (<strong>100–120 words</strong>) about your favorite weekday. In your essay, you must use <strong>all</strong> of the following words and expressions:
+        <span class="font-semibold text-indigo-950">early, cheese, after classes, in the evening, without</span>.
+      </div>
+
+      <!-- Live Required Words & Word Count Bar -->
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-slate-50 border border-slate-200 rounded-xl p-4">
+        <div>
+          <span class="block text-[11px] font-bold uppercase tracking-wider text-slate-500 mb-2">Mandatory Words & Expressions Tracker</span>
+          <div class="flex flex-wrap gap-2" id="required-badges">
+            <span data-phrase="early" class="req-badge px-3 py-1 rounded-full text-xs font-semibold bg-white border border-slate-300 text-slate-600 transition">
+              ○ early
+            </span>
+            <span data-phrase="cheese" class="req-badge px-3 py-1 rounded-full text-xs font-semibold bg-white border border-slate-300 text-slate-600 transition">
+              ○ cheese
+            </span>
+            <span data-phrase="after classes" class="req-badge px-3 py-1 rounded-full text-xs font-semibold bg-white border border-slate-300 text-slate-600 transition">
+              ○ after classes
+            </span>
+            <span data-phrase="in the evening" class="req-badge px-3 py-1 rounded-full text-xs font-semibold bg-white border border-slate-300 text-slate-600 transition">
+              ○ in the evening
+            </span>
+            <span data-phrase="without" class="req-badge px-3 py-1 rounded-full text-xs font-semibold bg-white border border-slate-300 text-slate-600 transition">
+              ○ without
+            </span>
+          </div>
+        </div>
+
+        <!-- Live Word Counter -->
+        <div class="shrink-0 bg-white border border-slate-200 rounded-xl px-4 py-2.5 text-center sm:text-right">
+          <span class="block text-[11px] font-bold uppercase tracking-wider text-slate-500">Word Count</span>
+          <div class="flex items-baseline justify-center sm:justify-end gap-1">
+            <span id="word-count-number" class="text-xl font-extrabold text-slate-800">0</span>
+            <span class="text-xs font-semibold text-slate-500">/ 100–120 words</span>
+          </div>
+          <span id="word-count-status" class="text-[11px] font-medium text-slate-400">Aim for 100–120 words</span>
+        </div>
+      </div>
+
+      <!-- Essay Textarea -->
+      <div>
+        <label for="essay-input" class="sr-only">Your essay about your favorite weekday</label>
+        <textarea id="essay-input" rows="8" oninput="updateWritingTracker()"
+          placeholder="Write your essay here (100–120 words)..."
+          class="w-full p-4 sm:p-5 rounded-2xl border border-slate-300 bg-white text-slate-900 text-sm sm:text-base leading-relaxed focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 transition"></textarea>
+      </div>
+
+      <!-- Writing Rubric & Model Essay Feedback (Hidden until Submit) -->
+      <div id="writing-feedback" class="hidden space-y-4"></div>
+    </section>
+
+    <!-- Bottom Submit / Clear Action Bar -->
     <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm flex flex-col sm:flex-row items-center justify-between gap-4 no-print">
       <div class="text-sm text-slate-600 text-center sm:text-left">
-        Finished reviewing your answers? Submit to calculate your score out of <strong>70 points</strong> (includes 10p <em>din oficiu</em>).
+        Ready to check your work? Answers and explanations appear only after submission.
       </div>
       <div class="flex flex-wrap items-center justify-center gap-3 w-full sm:w-auto">
         <button onclick="resetExam()" class="px-5 py-3 rounded-xl border border-slate-300 text-slate-700 hover:bg-slate-50 font-semibold text-sm transition w-full sm:w-auto">
@@ -334,249 +447,273 @@
 
   </main>
 
-  <!-- Custom Modal / Toast Notification (No alert() used) -->
+  <!-- Toast Notification (No alert() used) -->
   <div id="toast-message" class="fixed bottom-5 right-5 z-50 hidden max-w-sm bg-slate-900 text-white px-4 py-3 rounded-xl shadow-lg text-sm font-medium flex items-center gap-2.5 transition-all">
     <span id="toast-text">Notification</span>
   </div>
 
-  <!-- JavaScript Application Logic -->
   <script>
     // =========================================================================
-    // 1. EXAM DATA & ANSWER KEYS
+    // 1. EXAM DATA & ANSWER KEYS (Hidden until submission)
     // =========================================================================
     const examData = {
       ex1: [
-        { id: 1, accepted: ['in'], displayAnswer: 'in', explanation: 'Use "in" with towns, cities, and countries (lives in a small town).' },
-        { id: 2, accepted: ['in'], displayAnswer: 'in', explanation: 'Use "in" for enclosed or defined public areas like "in the park".' },
-        { id: 3, accepted: ['but', 'while', 'whereas'], displayAnswer: 'but / while', explanation: 'Conjunction showing contrast between Anna\'s hobby and the narrator\'s hobby.' },
-        { id: 4, accepted: ['on'], displayAnswer: 'on', explanation: 'Standard English collocation: "live on a farm" / "work on a farm".' },
-        { id: 5, accepted: ['which'], displayAnswer: 'which', explanation: 'Non-defining relative pronoun referring to animals/things ("a dog and two cats, which...").' }
+        {
+          id: 'a',
+          before: 'The movie was so',
+          root: 'BORE',
+          after: 'that many people left before it ended.',
+          accepted: ['boring'],
+          displayAnswer: 'boring',
+          explanation: '-ing adjective describing the thing that causes boredom ("The movie was so boring").'
+        },
+        {
+          id: 'b',
+          before: 'He is such a',
+          root: 'CARE',
+          after: 'student because he never does his homework.',
+          accepted: ['careless'],
+          displayAnswer: 'careless',
+          explanation: 'Negative suffix "-less" meaning without care ("careless student").'
+        },
+        {
+          id: 'c',
+          before: 'I need more',
+          root: 'INFORM',
+          after: 'about the English course before registering.',
+          accepted: ['information'],
+          displayAnswer: 'information',
+          explanation: 'Uncountable noun derived from "inform" ("more information").'
+        },
+        {
+          id: 'd',
+          before: 'His',
+          root: 'DECIDE',
+          after: 'to study abroad surprised everyone.',
+          accepted: ['decision'],
+          displayAnswer: 'decision',
+          explanation: 'Noun needed after possessive determiner "His" → "decision".'
+        },
+        {
+          id: 'e',
+          before: 'He wants to be a',
+          root: 'SCIENCE',
+          after: 'when he finishes university.',
+          accepted: ['scientist'],
+          displayAnswer: 'scientist',
+          explanation: 'Person/profession noun derived from "science" → "scientist".'
+        }
       ],
       ex2: [
         {
           id: 1,
-          prompt: 'Look! The birds __________ in the sky.',
-          options: { A: 'fly', B: 'are flying', C: 'flies' },
-          correct: 'B',
-          explanation: '"Look!" signals an action happening right now → Present Continuous ("are flying").'
+          prompt: 'She usually ___ her homework in the afternoon.',
+          options: { a: 'is doing', b: 'does', c: 'do' },
+          correct: 'b',
+          explanation: '"Usually" indicates a habitual action → Present Simple, 3rd person singular ("does").'
         },
         {
           id: 2,
-          prompt: 'Adam __________ to the cinema every Saturday.',
-          options: { A: 'goes', B: 'go', C: "don't go" },
-          correct: 'A',
-          explanation: '"Every Saturday" indicates a routine → Present Simple, 3rd person singular ("goes").'
+          prompt: 'Listen! Someone ___ at the door.',
+          options: { a: 'knocks', b: 'is knocking', c: 'knocking' },
+          correct: 'b',
+          explanation: '"Listen!" signals an action happening right now → Present Continuous ("is knocking").'
         },
         {
           id: 3,
-          prompt: 'How __________ apples are there in the basket?',
-          options: { A: 'much', B: 'many', C: 'any' },
-          correct: 'B',
-          explanation: '"Apples" is a countable plural noun → "How many".'
+          prompt: 'There are many ___ on that farm.',
+          options: { a: 'oxes', b: 'oxen', c: 'ox' },
+          correct: 'b',
+          explanation: 'Irregular plural noun: one ox → many oxen.'
         },
         {
           id: 4,
-          prompt: "This is __________ book. It's not mine.",
-          options: { A: "Mary's", B: 'Marys', C: 'Mary' },
-          correct: 'A',
-          explanation: 'Possessive ’s is needed to show ownership ("Mary\'s book").'
+          prompt: '___ student over there is in the English club.',
+          options: { a: 'This', b: 'These', c: 'That' },
+          correct: 'c',
+          explanation: 'Singular noun ("student") + "over there" (distance) → demonstrative "That".'
         },
         {
           id: 5,
-          prompt: 'My brother is __________ than me.',
-          options: { A: 'tall', B: 'taller', C: 'tallest' },
-          correct: 'B',
-          explanation: 'Comparative form before "than" → "taller".'
+          prompt: "I don't like ___ shoes. They are too old.",
+          options: { a: 'this', b: 'that', c: 'these' },
+          correct: 'c',
+          explanation: 'Plural noun ("shoes") → plural demonstrative "these".'
         },
         {
           id: 6,
-          prompt: 'We __________ breakfast at 7 o’clock every morning.',
-          options: { A: 'have', B: 'having', C: 'has' },
-          correct: 'A',
-          explanation: 'Habitual action with plural subject "We" → Present Simple ("have").'
+          prompt: 'He ___ the book two months ago.',
+          options: { a: 'rode', b: 'read', c: 'red' },
+          correct: 'b',
+          explanation: '"Two months ago" → Past Simple of "read" (spelled "read", pronounced /red/).'
         },
         {
           id: 7,
-          prompt: "There isn't __________ milk in the fridge.",
-          options: { A: 'some', B: 'a', C: 'any' },
-          correct: 'C',
-          explanation: 'Negative sentence with an uncountable noun ("milk") → "any".'
+          prompt: 'This is the ___ movie I have ever seen.',
+          options: { a: 'funny', b: 'funiest', c: 'funniest' },
+          correct: 'c',
+          explanation: 'Superlative form of "funny" (y → i + est) → "funniest".'
         },
         {
           id: 8,
-          prompt: 'Where __________ you live?',
-          options: { A: 'do', B: 'does', C: 'are' },
-          correct: 'A',
-          explanation: 'Present Simple question auxiliary for "you" → "do".'
+          prompt: "The boy didn't ___ what I said.",
+          options: { a: 'understand', b: 'understood', c: 'understod' },
+          correct: 'a',
+          explanation: 'After "didn’t", always use the base/infinitive form of the verb ("understand").'
         },
         {
           id: 9,
-          prompt: 'My birthday is __________ May.',
-          options: { A: 'on', B: 'in', C: 'at' },
-          correct: 'B',
-          explanation: 'Use preposition "in" before months ("in May").'
+          prompt: 'We met ___ Easter Day for the first time.',
+          options: { a: 'at', b: 'on', c: 'in' },
+          correct: 'b',
+          explanation: 'Use "on" with specific named days containing the word "Day" ("on Easter Day").'
         },
         {
           id: 10,
-          prompt: 'Can you play __________ guitar?',
-          options: { A: 'a', B: 'the', C: '-' },
-          correct: 'B',
-          explanation: 'Use the definite article "the" with musical instruments ("play the guitar").'
+          prompt: 'My brother is ___ than me, but I am the ___ in my class.',
+          options: { a: 'taller / tallest', b: 'tallest / taller', c: 'tall / tallest' },
+          correct: 'a',
+          explanation: 'Comparative ("taller than") in the first clause, superlative ("the tallest in my class") in the second.'
         }
       ],
       ex3: [
         {
           id: 1,
-          ro: 'Sora mea citește o carte acum.',
-          model: 'My sister is reading a book now.',
-          accepted: [
-            'my sister is reading a book now',
-            "my sister's reading a book now",
-            'my sister is reading a book right now'
-          ],
-          explanation: 'Present Continuous ("is reading") because of the time marker "acum" (now).'
+          before: 'We often get',
+          after: 'early in the morning on school days.',
+          accepted: ['up'],
+          explanation: 'Phrasal verb "get up" = wake up and leave bed.'
         },
         {
           id: 2,
-          ro: 'Noi nu ne întâlnim cu prietenii de luni până vineri.',
-          model: "We don't meet our friends from Monday to Friday.",
-          accepted: [
-            "we don't meet our friends from monday to friday",
-            'we do not meet our friends from monday to friday',
-            "we don't meet with our friends from monday to friday",
-            'we do not meet with our friends from monday to friday',
-            "we don't meet friends from monday to friday",
-            'we do not meet friends from monday to friday',
-            "we don't meet our friends monday to friday"
-          ],
-          explanation: 'Repeated weekly routine → Present Simple negative ("don\'t meet / do not meet").'
+          before: "I don't know",
+          after: 'to put my luggage.',
+          accepted: ['where'],
+          explanation: 'Question word asking about place/location ("where to put my luggage").'
         },
         {
           id: 3,
-          ro: 'Există un măr pe masă?',
-          model: 'Is there an apple on the table?',
-          accepted: [
-            'is there an apple on the table',
-            'is there one apple on the table'
-          ],
-          explanation: 'Singular existential question ("Is there...?") + indefinite article "an" before vowel sound "apple".'
+          before: 'The',
+          after: 'are all on the pond.',
+          accepted: ['geese'],
+          explanation: 'Plural noun matching plural verb "are" ("The geese are...").'
         },
         {
           id: 4,
-          ro: 'El merge la școală cu autobuzul în fiecare zi.',
-          model: 'He goes to school by bus every day.',
-          accepted: [
-            'he goes to school by bus every day',
-            'he goes to school by bus everyday',
-            'every day he goes to school by bus'
-          ],
-          explanation: '3rd person singular Present Simple ("goes") + means of transport ("by bus").'
+          before: '',
+          after: "is a chemist's between the bank and the baker's, if you need any medicines.",
+          accepted: ['there'],
+          explanation: 'Existential structure "There is..." indicating location.'
         },
         {
           id: 5,
-          ro: 'Filmul este mai bun decât cartea.',
-          model: 'The movie is better than the book.',
-          accepted: [
-            'the movie is better than the book',
-            'the film is better than the book'
-          ],
-          explanation: 'Irregular comparative of "good" → "better than".'
+          before: 'Our English lesson finishes at half past eleven',
+          after: 'Monday morning.',
+          accepted: ['on'],
+          explanation: 'Use "on" before days of the week, even when followed by morning/afternoon ("on Monday morning").'
         }
       ],
       ex4: [
         {
-          id: 1,
-          before: 'My dog is very',
-          after: 'and loves running in the park.',
-          root: 'PLAY',
-          accepted: ['playful'],
-          displayAnswer: 'playful',
-          explanation: 'Adjective needed after "is very" → playful.'
+          id: 'a',
+          ro: 'Părinții Mariei și ai lui Denis lucrează până târziu astăzi.',
+          model: "Maria and Denis's parents are working late today.",
+          accepted: [
+            "maria and denis's parents are working late today",
+            "maria and denis' parents are working late today",
+            "maria's and denis's parents are working late today",
+            "maria's and denis' parents are working late today",
+            "maria and denis's parents work late today",
+            "maria's and denis's parents work late today"
+          ],
+          explanation: 'Shared possession ("Maria and Denis’s parents") + Present Continuous ("are working late today") for a temporary action happening today.'
         },
         {
-          id: 2,
-          before: 'She is a famous',
-          after: 'in London.',
-          root: 'DANCE',
-          accepted: ['dancer'],
-          displayAnswer: 'dancer',
-          explanation: 'Noun referring to a person ("a famous...") → dancer.'
+          id: 'b',
+          ro: 'Avem nevoie de două pâini, niște roșii și o cutie de lapte pentru micul dejun.',
+          model: 'We need two loaves of bread, some tomatoes and a carton of milk for breakfast.',
+          accepted: [
+            'we need two loaves of bread some tomatoes and a carton of milk for breakfast',
+            'we need two loaves of bread some tomatoes and a box of milk for breakfast',
+            'we need two breads some tomatoes and a carton of milk for breakfast',
+            'we need two breads some tomatoes and a box of milk for breakfast'
+          ],
+          explanation: 'Partitive expressions: "two loaves of bread", "some tomatoes", and "a carton/box of milk".'
         },
         {
-          id: 3,
-          before: 'This book is very',
-          after: '. I love it!',
-          root: 'INTEREST',
-          accepted: ['interesting'],
-          displayAnswer: 'interesting',
-          explanation: '-ing adjective describing the quality of the book → interesting.'
+          id: 'c',
+          ro: 'Vărul tatălui ei a locuit în Franța acum trei ani, dar nu vorbește fluent limba franceză.',
+          model: "Her father's cousin lived in France three years ago, but he doesn't speak French fluently.",
+          accepted: [
+            "her father's cousin lived in france three years ago but he doesn't speak french fluently",
+            "her father's cousin lived in france three years ago but she doesn't speak french fluently",
+            "her father's cousin lived in france 3 years ago but he doesn't speak french fluently",
+            "her father's cousin lived in france 3 years ago but she doesn't speak french fluently",
+            "her father's cousin lived in france three years ago but he does not speak french fluently",
+            "her father's cousin lived in france three years ago but she does not speak french fluently",
+            "her father's cousin lived in france three years ago but he doesn't speak fluent french",
+            "her father's cousin lived in france three years ago but she doesn't speak fluent french"
+          ],
+          explanation: '"Three years ago" requires Past Simple ("lived"), contrasted with Present Simple ("doesn\'t speak French fluently").'
         },
         {
-          id: 4,
-          before: 'It was a',
-          after: 'day, so we went to the beach.',
-          root: 'SUN',
-          accepted: ['sunny'],
-          displayAnswer: 'sunny',
-          explanation: 'Adjective describing the weather/day (double "n") → sunny.'
+          id: 'd',
+          ro: 'Noi ne vizităm bunicii de două ori pe lună.',
+          model: 'We visit our grandparents twice a month.',
+          accepted: [
+            'we visit our grandparents twice a month',
+            'we visit our grandparents two times a month'
+          ],
+          explanation: 'Routine frequency → Present Simple ("We visit our grandparents twice a month").'
         },
         {
-          id: 5,
-          before: 'They are having a',
-          after: 'day at the cinema.',
-          root: 'WONDER',
-          accepted: ['wonderful'],
-          displayAnswer: 'wonderful',
-          explanation: 'Adjective describing the day (single "l" at the end) → wonderful.'
+          id: 'e',
+          ro: 'Ale cui sunt aceste șosete din spatele fotoliului?',
+          model: 'Whose are these socks behind the armchair?',
+          accepted: [
+            'whose are these socks behind the armchair',
+            'whose socks are these behind the armchair',
+            'whose are those socks behind the armchair'
+          ],
+          explanation: 'Possessive question word "Whose" + plural demonstrative "these socks" + preposition "behind the armchair".'
         }
       ],
-      ex5: [
+      reading: [
         {
-          id: 1,
-          question: "How is Mark's Saturday morning different from a weekday?",
-          options: {
-            A: 'He goes to the gym with Leo',
-            B: 'He wakes up later than usual',
-            C: 'He cleans the apartment'
-          },
+          gap: 1,
+          correct: 'D',
+          text: 'Both children and adults play all kinds of practical jokes then.',
+          explanation: 'Follows the general explanation of making people believe untrue things, introducing who plays these jokes (both children and adults).'
+        },
+        {
+          gap: 2,
+          correct: 'G',
+          text: 'Then they cry out “April Fool!” when the victims glance at their feet.',
+          explanation: 'Directly connects to "shoelaces are undone" in the preceding sentence ("glance at their feet").'
+        },
+        {
+          gap: 3,
           correct: 'B',
-          explanation: 'The text states: "On Saturdays, our routine changes. We don’t wake up early; instead, we stay in bed until nine o’clock."'
+          text: 'The media also join in.',
+          explanation: 'Introduces the following sentence: "They produce sensational news on television, radio, and in the press."'
         },
         {
-          id: 2,
-          question: 'What does Mark do while Leo is at the gym?',
-          options: {
-            A: 'He cooks breakfast',
-            B: 'He watches a movie',
-            C: 'He practices a musical instrument'
-          },
-          correct: 'C',
-          explanation: 'The text states: "Leo usually goes to the gym, while I prefer to read a book or practice the guitar in my room."'
+          gap: 4,
+          correct: 'H',
+          text: 'In the UK, the jokes and pranks should stop by noon.',
+          explanation: 'Sets up the contrast in the next sentence: "Those who continue to play jokes in the afternoon are April fools themselves."'
         },
         {
-          id: 3,
-          question: "What is Mark's opinion of action films?",
-          options: {
-            A: 'He likes them as much as Leo does',
-            B: 'He finds them exciting',
-            C: "He doesn't enjoy them very much"
-          },
-          correct: 'C',
-          explanation: 'Mark says: "Leo loves action films, but I think they are a bit boring."'
-        },
-        {
-          id: 4,
-          question: 'Where do the brothers usually eat dinner on Saturdays?',
-          reconstructedNote: true,
-          options: {
-            A: 'At home in their apartment',
-            B: 'At an Italian or Indian restaurant',
-            C: "At their friends' house"
-          },
-          correct: 'B',
-          explanation: 'The text says: "In the evening, we rarely cook at home; we usually try a new Italian or Indian restaurant."'
+          gap: 5,
+          correct: 'F',
+          text: 'Unfortunately, none of them are interesting.',
+          explanation: '"Them" refers back to "Several theories" in the previous sentence, leading to "So the origin... remains uncertain and unknown."'
         }
-      ]
+      ],
+      writing: {
+        requiredPhrases: ['early', 'cheese', 'after classes', 'in the evening', 'without'],
+        sampleEssay: `My favorite weekday is Friday because it marks the beginning of the weekend. Even though I wake up early at seven o’clock, I always feel energetic. For breakfast, I usually eat toast with cheese and drink a cup of warm tea. School passes quickly on Fridays, and after classes, I meet my best friends in the park to ride our bikes. In the evening, my whole family has dinner together and watches a comedy movie. I cannot imagine a great week without Friday, because it brings both fun with my friends and time to relax at home.`
+      }
     };
 
     let isSubmitted = false;
@@ -585,7 +722,23 @@
     // 2. RENDER EXERCISES ON PAGE LOAD
     // =========================================================================
     function renderExercises() {
-      // Render Exercise II (Multiple Choice)
+      // I.1. Word Formation
+      const ex1Container = document.getElementById('ex1-container');
+      ex1Container.innerHTML = examData.ex1.map(item => `
+        <div id="ex1-card-${item.id}" class="p-4 rounded-xl border border-slate-200 bg-slate-50/50 transition">
+          <div class="flex flex-wrap items-center gap-2 text-sm sm:text-base text-slate-900">
+            <span class="font-bold text-indigo-700">${item.id})</span>
+            <span>${item.before}</span>
+            <span class="font-bold text-xs tracking-wider px-2 py-0.5 rounded bg-indigo-100 text-indigo-900">(${item.root})</span>
+            <input type="text" id="ex1-input-${item.id}" autocomplete="off" spellcheck="false" placeholder="..."
+              class="w-36 px-3 py-1 text-center font-semibold text-indigo-950 bg-white border-b-2 border-indigo-400 rounded-t-md focus:outline-none focus:border-indigo-700 transition" />
+            <span>${item.after}</span>
+          </div>
+          <div id="ex1-feedback-${item.id}" class="hidden mt-2.5 text-xs px-3 py-2 rounded-lg"></div>
+        </div>
+      `).join('');
+
+      // I.2. Multiple Choice
       const ex2Container = document.getElementById('ex2-container');
       ex2Container.innerHTML = examData.ex2.map(item => `
         <div id="ex2-card-${item.id}" class="p-4 rounded-xl border border-slate-200 bg-slate-50/50 transition">
@@ -596,7 +749,7 @@
             ${Object.entries(item.options).map(([letter, text]) => `
               <label id="ex2-${item.id}-opt-${letter}" class="flex items-center gap-2.5 p-3 rounded-xl border border-slate-200 bg-white hover:border-indigo-300 cursor-pointer transition select-none">
                 <input type="radio" name="ex2-${item.id}" value="${letter}" class="w-4 h-4 text-indigo-600 focus:ring-indigo-500" />
-                <span class="text-xs font-bold px-1.5 py-0.5 rounded bg-slate-100 text-slate-700">${letter}</span>
+                <span class="text-xs font-bold px-1.5 py-0.5 rounded bg-slate-100 text-slate-700">${letter})</span>
                 <span class="text-sm font-medium text-slate-800">${text}</span>
               </label>
             `).join('')}
@@ -605,82 +758,331 @@
         </div>
       `).join('');
 
-      // Render Exercise III (Translations)
+      // I.3. Word Bank Gap Fill
       const ex3Container = document.getElementById('ex3-container');
       ex3Container.innerHTML = examData.ex3.map(item => `
         <div id="ex3-card-${item.id}" class="p-4 rounded-xl border border-slate-200 bg-slate-50/50 transition">
-          <label for="ex3-input-${item.id}" class="block font-semibold text-slate-900 mb-2">
-            <span class="font-bold text-indigo-700 mr-1.5">${item.id}.</span> ${item.ro}
-          </label>
-          <input type="text" id="ex3-input-${item.id}" placeholder="Type your English translation here..."
-            class="w-full px-4 py-2.5 rounded-xl border border-slate-300 bg-white text-slate-900 text-sm sm:text-base focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 transition" />
+          <div class="flex flex-wrap items-center gap-2 text-sm sm:text-base text-slate-900">
+            <span class="font-bold text-indigo-700">${item.id}.</span>
+            ${item.before ? `<span>${item.before}</span>` : ''}
+            <input type="text" id="ex3-input-${item.id}" autocomplete="off" spellcheck="false" placeholder="..."
+              class="w-32 px-3 py-1 text-center font-semibold text-indigo-950 bg-white border-b-2 border-indigo-400 rounded-t-md focus:outline-none focus:border-indigo-700 transition" />
+            <span>${item.after}</span>
+          </div>
           <div id="ex3-feedback-${item.id}" class="hidden mt-2.5 text-xs px-3 py-2 rounded-lg"></div>
         </div>
       `).join('');
 
-      // Render Exercise IV (Word Formation)
+      // I.4. Translation
       const ex4Container = document.getElementById('ex4-container');
       ex4Container.innerHTML = examData.ex4.map(item => `
         <div id="ex4-card-${item.id}" class="p-4 rounded-xl border border-slate-200 bg-slate-50/50 transition">
-          <div class="flex flex-wrap items-center gap-2 text-sm sm:text-base text-slate-900">
-            <span class="font-bold text-indigo-700">${item.id}.</span>
-            <span>${item.before}</span>
-            <input type="text" id="ex4-input-${item.id}" autocomplete="off" spellcheck="false" placeholder="..."
-              class="w-36 px-3 py-1 text-center font-semibold text-indigo-950 bg-white border-b-2 border-indigo-400 rounded-t-md focus:outline-none focus:border-indigo-700 transition" />
-            <span class="font-bold text-xs tracking-wider px-2 py-1 rounded bg-indigo-100 text-indigo-900">(${item.root})</span>
-            <span>${item.after}</span>
-          </div>
+          <label for="ex4-input-${item.id}" class="block font-semibold text-slate-900 mb-2">
+            <span class="font-bold text-indigo-700 mr-1.5">${item.id}.</span> ${item.ro}
+          </label>
+          <input type="text" id="ex4-input-${item.id}" placeholder="Type your English translation here..."
+            class="w-full px-4 py-2.5 rounded-xl border border-slate-300 bg-white text-slate-900 text-sm sm:text-base focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 transition" />
           <div id="ex4-feedback-${item.id}" class="hidden mt-2.5 text-xs px-3 py-2 rounded-lg"></div>
-        </div>
-      `).join('');
-
-      // Render Exercise V (Reading Comprehension)
-      const ex5Container = document.getElementById('ex5-container');
-      ex5Container.innerHTML = examData.ex5.map(item => `
-        <div id="ex5-card-${item.id}" class="p-4 sm:p-5 rounded-xl border border-slate-200 bg-slate-50/50 transition">
-          <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
-            <div class="font-bold text-slate-900">
-              <span class="text-indigo-700 mr-1.5">${item.id}.</span> ${item.question}
-            </div>
-            ${item.reconstructedNote ? `<span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-sky-100 text-sky-800">Options reconstructed from text</span>` : ''}
-          </div>
-          <div class="space-y-2">
-            ${Object.entries(item.options).map(([letter, text]) => `
-              <label id="ex5-${item.id}-opt-${letter}" class="flex items-center gap-3 p-3 rounded-xl border border-slate-200 bg-white hover:border-indigo-300 cursor-pointer transition select-none">
-                <input type="radio" name="ex5-${item.id}" value="${letter}" class="w-4 h-4 text-indigo-600 focus:ring-indigo-500" />
-                <span class="text-xs font-bold px-2 py-0.5 rounded bg-slate-100 text-slate-700">${letter}</span>
-                <span class="text-sm font-medium text-slate-800">${text}</span>
-              </label>
-            `).join('')}
-          </div>
-          <div id="ex5-feedback-${item.id}" class="hidden mt-3 text-xs font-medium px-3 py-2 rounded-lg"></div>
         </div>
       `).join('');
     }
 
     // =========================================================================
-    // 4. RESET EXAM LOGIC
+    // 3. LIVE WRITING WORD COUNT & REQUIRED PHRASE TRACKER
+    // =========================================================================
+    function getEssayStats(text) {
+      const cleaned = text.trim();
+      const words = cleaned ? cleaned.split(/\s+/).filter(Boolean) : [];
+      const wordCount = words.length;
+      const lowerText = cleaned.toLowerCase();
+
+      const matchedPhrases = examData.writing.requiredPhrases.filter(phrase => {
+        const escaped = phrase.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+        const regex = new RegExp(`\\b${escaped}\\b`, 'i');
+        return regex.test(lowerText);
+      });
+
+      return { wordCount, matchedPhrases };
+    }
+
+    function updateWritingTracker() {
+      const text = document.getElementById('essay-input').value;
+      const { wordCount, matchedPhrases } = getEssayStats(text);
+
+      // Update word count number & color
+      const numEl = document.getElementById('word-count-number');
+      const statusEl = document.getElementById('word-count-status');
+      numEl.textContent = wordCount;
+
+      if (wordCount >= 100 && wordCount <= 120) {
+        numEl.className = 'text-xl font-extrabold text-emerald-600';
+        statusEl.textContent = 'Target range reached (100–120)!';
+        statusEl.className = 'text-[11px] font-semibold text-emerald-600';
+      } else if (wordCount > 120) {
+        numEl.className = 'text-xl font-extrabold text-amber-600';
+        statusEl.textContent = 'Slightly over 120 words';
+        statusEl.className = 'text-[11px] font-semibold text-amber-600';
+      } else {
+        numEl.className = 'text-xl font-extrabold text-slate-800';
+        statusEl.textContent = `${100 - wordCount} more words to reach 100`;
+        statusEl.className = 'text-[11px] font-medium text-slate-500';
+      }
+
+      // Update required badges
+      document.querySelectorAll('.req-badge').forEach(badge => {
+        const phrase = badge.getAttribute('data-phrase');
+        const isUsed = matchedPhrases.includes(phrase);
+        if (isUsed) {
+          badge.textContent = `✓ ${phrase}`;
+          badge.className = 'req-badge px-3 py-1 rounded-full text-xs font-bold bg-emerald-100 border border-emerald-400 text-emerald-900 transition';
+        } else {
+          badge.textContent = `○ ${phrase}`;
+          badge.className = 'req-badge px-3 py-1 rounded-full text-xs font-semibold bg-white border border-slate-300 text-slate-600 transition';
+        }
+      });
+    }
+
+    // =========================================================================
+    // 4. NORMALIZATION & GRADING LOGIC (Answers revealed ONLY on Submit)
+    // =========================================================================
+    function normalizeText(str) {
+      return str
+        .toLowerCase()
+        .replace(/[’‘]/g, "'")
+        .replace(/[.,!?;:"]/g, '')
+        .replace(/\s+/g, ' ')
+        .trim();
+    }
+
+    function gradeExam() {
+      isSubmitted = true;
+      pauseTimer();
+
+      let ex1Points = 0; // out of 5
+      let ex2Points = 0; // out of 10
+      let ex3Points = 0; // out of 5
+      let ex4Points = 0; // out of 10
+      let readingPoints = 0; // out of 30
+
+      // --- Grade I.1 (5 x 1p) ---
+      examData.ex1.forEach(item => {
+        const input = document.getElementById(`ex1-input-${item.id}`);
+        const card = document.getElementById(`ex1-card-${item.id}`);
+        const fb = document.getElementById(`ex1-feedback-${item.id}`);
+        const userVal = normalizeText(input.value);
+        const isCorrect = item.accepted.includes(userVal);
+
+        fb.classList.remove('hidden', 'bg-emerald-50', 'text-emerald-900', 'bg-rose-50', 'text-rose-900');
+        card.classList.remove('border-slate-200', 'border-emerald-300', 'border-rose-300');
+
+        if (isCorrect) {
+          ex1Points += 1;
+          card.classList.add('border-emerald-300');
+          fb.classList.add('bg-emerald-50', 'text-emerald-900');
+          fb.innerHTML = `<strong>✓ Correct (+1p):</strong> <code>${item.displayAnswer}</code> — ${item.explanation}`;
+        } else {
+          card.classList.add('border-rose-300');
+          fb.classList.add('bg-rose-50', 'text-rose-900');
+          fb.innerHTML = `<strong>✗ Incorrect (0p):</strong> Correct answer: <strong>${item.displayAnswer}</strong> — ${item.explanation}`;
+        }
+      });
+
+      // --- Grade I.2 (10 x 1p) ---
+      examData.ex2.forEach(item => {
+        const selected = document.querySelector(`input[name="ex2-${item.id}"]:checked`);
+        const userChoice = selected ? selected.value : null;
+        const card = document.getElementById(`ex2-card-${item.id}`);
+        const fb = document.getElementById(`ex2-feedback-${item.id}`);
+
+        ['a', 'b', 'c'].forEach(letter => {
+          const optLabel = document.getElementById(`ex2-${item.id}-opt-${letter}`);
+          optLabel.classList.remove('border-emerald-500', 'bg-emerald-50', 'border-rose-500', 'bg-rose-50');
+          if (letter === item.correct) {
+            optLabel.classList.add('border-emerald-500', 'bg-emerald-50');
+          } else if (letter === userChoice && userChoice !== item.correct) {
+            optLabel.classList.add('border-rose-500', 'bg-rose-50');
+          }
+        });
+
+        fb.classList.remove('hidden', 'bg-emerald-50', 'text-emerald-900', 'bg-rose-50', 'text-rose-900');
+        card.classList.remove('border-slate-200', 'border-emerald-300', 'border-rose-300');
+
+        if (userChoice === item.correct) {
+          ex2Points += 1;
+          card.classList.add('border-emerald-300');
+          fb.classList.add('bg-emerald-50', 'text-emerald-900');
+          fb.innerHTML = `<strong>✓ Correct (+1p):</strong> ${item.explanation}`;
+        } else {
+          card.classList.add('border-rose-300');
+          fb.classList.add('bg-rose-50', 'text-rose-900');
+          fb.innerHTML = `<strong>✗ Incorrect (0p):</strong> Correct answer is <strong>${item.correct}) ${item.options[item.correct]}</strong>. ${item.explanation}`;
+        }
+      });
+
+      // --- Grade I.3 (5 x 1p) ---
+      examData.ex3.forEach(item => {
+        const input = document.getElementById(`ex3-input-${item.id}`);
+        const card = document.getElementById(`ex3-card-${item.id}`);
+        const fb = document.getElementById(`ex3-feedback-${item.id}`);
+        const userVal = normalizeText(input.value);
+        const isCorrect = item.accepted.includes(userVal);
+
+        fb.classList.remove('hidden', 'bg-emerald-50', 'text-emerald-900', 'bg-rose-50', 'text-rose-900');
+        card.classList.remove('border-slate-200', 'border-emerald-300', 'border-rose-300');
+
+        if (isCorrect) {
+          ex3Points += 1;
+          card.classList.add('border-emerald-300');
+          fb.classList.add('bg-emerald-50', 'text-emerald-900');
+          fb.innerHTML = `<strong>✓ Correct (+1p):</strong> ${item.explanation}`;
+        } else {
+          card.classList.add('border-rose-300');
+          fb.classList.add('bg-rose-50', 'text-rose-900');
+          const displayWord = item.id === 4 ? 'There' : item.accepted[0];
+          fb.innerHTML = `<strong>✗ Incorrect (0p):</strong> Correct word: <strong>${displayWord}</strong>. ${item.explanation}`;
+        }
+      });
+
+      // --- Grade I.4 (5 x 2p) ---
+      examData.ex4.forEach(item => {
+        const input = document.getElementById(`ex4-input-${item.id}`);
+        const card = document.getElementById(`ex4-card-${item.id}`);
+        const fb = document.getElementById(`ex4-feedback-${item.id}`);
+        const userVal = normalizeText(input.value);
+        const isCorrect = item.accepted.includes(userVal);
+
+        fb.classList.remove('hidden', 'bg-emerald-50', 'text-emerald-900', 'bg-rose-50', 'text-rose-900');
+        card.classList.remove('border-slate-200', 'border-emerald-300', 'border-rose-300');
+
+        if (isCorrect) {
+          ex4Points += 2;
+          card.classList.add('border-emerald-300');
+          fb.classList.add('bg-emerald-50', 'text-emerald-900');
+          fb.innerHTML = `<strong>✓ Correct (+2p):</strong> ${item.explanation}`;
+        } else {
+          card.classList.add('border-rose-300');
+          fb.classList.add('bg-rose-50', 'text-rose-900');
+          fb.innerHTML = `<strong>✗ Review Translation (0p auto-match):</strong> Model answer: <em>"${item.model}"</em> — ${item.explanation}`;
+        }
+      });
+
+      // --- Grade Subiectul II: Reading Comprehension (5 x 6p = 30p) ---
+      const readingFb = document.getElementById('reading-feedback');
+      readingFb.classList.remove('hidden');
+      readingFb.innerHTML = `
+        <h4 class="text-xs font-bold uppercase tracking-wider text-slate-600 mb-2">Reading Comprehension Answer Key & Explanations</h4>
+        ${examData.reading.map(item => {
+          const select = document.getElementById(`reading-gap-${item.gap}`);
+          const userChoice = select.value;
+          const isCorrect = userChoice === item.correct;
+          select.classList.remove('border-indigo-300', 'border-emerald-500', 'bg-emerald-50', 'border-rose-500', 'bg-rose-50');
+          if (isCorrect) {
+            readingPoints += 6;
+            select.classList.add('border-emerald-500', 'bg-emerald-50');
+            return `
+              <div class="p-3 rounded-xl bg-emerald-50 border border-emerald-200 text-xs text-emerald-950">
+                <strong>✓ Gap ${item.gap}) — ${item.correct} (+6p):</strong> "${item.text}" — ${item.explanation}
+              </div>
+            `;
+          } else {
+            select.classList.add('border-rose-500', 'bg-rose-50');
+            return `
+              <div class="p-3 rounded-xl bg-rose-50 border border-rose-200 text-xs text-rose-950">
+                <strong>✗ Gap ${item.gap}) — You chose ${userChoice || 'nothing'} (0p):</strong> Correct answer is <strong>${item.correct})</strong> <em>"${item.text}"</em> — ${item.explanation}
+              </div>
+            `;
+          }
+        }).join('')}
+      `;
+
+      // --- Evaluate Subiectul III: Writing Checklist + Sample Model ---
+      const essayText = document.getElementById('essay-input').value;
+      const { wordCount, matchedPhrases } = getEssayStats(essayText);
+      const allPhrasesUsed = matchedPhrases.length === examData.writing.requiredPhrases.length;
+      const wordCountOk = wordCount >= 100 && wordCount <= 120;
+
+      const writingFb = document.getElementById('writing-feedback');
+      writingFb.classList.remove('hidden');
+      writingFb.innerHTML = `
+        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-3">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <h4 class="text-sm font-bold text-slate-900">Writing Rubric Checklist (30 points — Teacher Review)</h4>
+            <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-indigo-100 text-indigo-900">
+              ${matchedPhrases.length}/5 required phrases • ${wordCount} words
+            </span>
+          </div>
+          <ul class="text-xs sm:text-sm space-y-1.5 text-slate-700">
+            <li>
+              ${wordCountOk
+                ? '<span class="text-emerald-600 font-bold">✓ Word Count:</span> Your essay has <strong>' + wordCount + ' words</strong>, right inside the required 100–120 word limit.'
+                : '<span class="text-amber-600 font-bold">! Word Count:</span> Your essay has <strong>' + wordCount + ' words</strong> (target is 100–120 words).'}
+            </li>
+            <li>
+              ${allPhrasesUsed
+                ? '<span class="text-emerald-600 font-bold">✓ Mandatory Vocabulary:</span> All 5 required words/expressions were included!'
+                : '<span class="text-rose-600 font-bold">✗ Mandatory Vocabulary:</span> Missing: <strong>' + examData.writing.requiredPhrases.filter(p => !matchedPhrases.includes(p)).join(', ') + '</strong>.'}
+            </li>
+            <li class="text-slate-500 text-xs pt-1">
+              * Note: In the official Olympiad marking scheme, Writing (30p) is graded by your teacher for task achievement, coherence, grammar accuracy, and vocabulary range.
+            </li>
+          </ul>
+          <div class="pt-3 border-t border-slate-200">
+            <span class="block text-xs font-bold uppercase tracking-wider text-indigo-700 mb-1.5">Sample Model Essay (112 words)</span>
+            <p class="text-sm text-slate-800 bg-white p-4 rounded-xl border border-slate-200 leading-relaxed italic">
+              "${examData.writing.sampleEssay}"
+            </p>
+          </div>
+        </div>
+      `;
+
+      // --- Update Top Score Banner ---
+      const useOfEnglishTotal = ex1Points + ex2Points + ex3Points + ex4Points; // max 30
+      const oficiu = 10;
+      const autoTotal = oficiu + useOfEnglishTotal + readingPoints; // max 70
+
+      document.getElementById('auto-score-text').textContent = autoTotal;
+      document.getElementById('score-breakdown-text').innerHTML = `
+        <strong>Breakdown:</strong> 10p <em>din oficiu</em> +
+        <strong>${useOfEnglishTotal}/30p</strong> Use of English (I.1: ${ex1Points}/5, I.2: ${ex2Points}/10, I.3: ${ex3Points}/5, I.4: ${ex4Points}/10) +
+        <strong>${readingPoints}/30p</strong> Reading Comprehension.
+      `;
+
+      const banner = document.getElementById('score-banner');
+      banner.classList.remove('hidden');
+      banner.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      showToast(`Submitted! Auto-graded score: ${autoTotal}/70 points.`);
+    }
+
+    // =========================================================================
+    // 5. RESET EXAM
     // =========================================================================
     function resetExam() {
       isSubmitted = false;
       document.getElementById('score-banner').classList.add('hidden');
       renderExercises();
 
-      // Clear Exercise I inputs
-      examData.ex1.forEach(item => {
-        const input = document.getElementById(`ex1-${item.id}`);
-        input.value = '';
-        input.classList.remove('border-emerald-500', 'bg-emerald-50', 'text-emerald-900', 'border-rose-500', 'bg-rose-50', 'text-rose-900');
-        input.classList.add('border-indigo-400');
-      });
-      document.getElementById('ex1-feedback').classList.add('hidden');
+      // Reset Reading selects & feedback
+      for (let i = 1; i <= 5; i++) {
+        const sel = document.getElementById(`reading-gap-${i}`);
+        sel.value = '';
+        sel.classList.remove('border-emerald-500', 'bg-emerald-50', 'border-rose-500', 'bg-rose-50');
+        sel.classList.add('border-indigo-300');
+      }
+      document.getElementById('reading-feedback').classList.add('hidden');
+      document.getElementById('reading-feedback').innerHTML = '';
+
+      // Reset Writing textarea & feedback
+      document.getElementById('essay-input').value = '';
+      updateWritingTracker();
+      document.getElementById('writing-feedback').classList.add('hidden');
+      document.getElementById('writing-feedback').innerHTML = '';
 
       window.scrollTo({ top: 0, behavior: 'smooth' });
-      showToast('All answers cleared. Ready for a fresh attempt!');
+      showToast('Exam cleared and ready for a new attempt.');
     }
 
     // =========================================================================
-    // 5. 90-MINUTE COUNTDOWN TIMER
+    // 6. 90-MINUTE COUNTDOWN TIMER & TOAST HELPER
     // =========================================================================
     let timeRemainingSeconds = 90 * 60;
     let timerInterval = null;
@@ -691,12 +1093,7 @@
       const secs = timeRemainingSeconds % 60;
       const display = document.getElementById('timer-display');
       display.textContent = `${String(mins).padStart(2, '0')}:${String(secs).padStart(2, '0')}`;
-
-      if (timeRemainingSeconds <= 300) {
-        display.classList.add('text-rose-600');
-      } else {
-        display.classList.remove('text-rose-600');
-      }
+      display.classList.toggle('text-rose-600', timeRemainingSeconds <= 300);
     }
 
     function toggleTimer() {
@@ -736,9 +1133,6 @@
       updateTimerDisplay();
     }
 
-    // =========================================================================
-    // 6. TOAST NOTIFICATION HELPER
-    // =========================================================================
     let toastTimeout;
     function showToast(msg) {
       const toast = document.getElementById('toast-message');
@@ -750,10 +1144,10 @@
       }, 3500);
     }
 
-    // Initialize on load
     window.addEventListener('DOMContentLoaded', () => {
       renderExercises();
       updateTimerDisplay();
+      updateWritingTracker();
     });
   </script>
 </body>
